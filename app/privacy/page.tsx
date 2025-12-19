@@ -99,7 +99,7 @@ export default function PrivacyPage() {
   return (
     <>
       {/* Page Header */}
-      <section className='bg-gradient-to-br from-slate-900 to-slate-800 text-white py-20'>
+      <section className='bg-linear-to-br from-slate-900 to-slate-800 text-white py-20'>
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -152,7 +152,7 @@ export default function PrivacyPage() {
                   variants={fadeInUp}
                   className='bg-white rounded-2xl p-8 shadow-sm border border-slate-200'>
                   <div className='flex items-start gap-4'>
-                    <div className='flex-shrink-0 w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center'>
+                    <div className='shrink-0 w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center'>
                       <Icon
                         className='w-6 h-6 text-emerald-700'
                         aria-hidden='true'
